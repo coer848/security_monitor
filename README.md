@@ -110,7 +110,7 @@ Herramienta de **Blue Team** para uso defensivo y educativo.
 
 ## Autor
 
-**Gabo** — Técnico en Programación de Software (SENA) · Redes de Telecomunicaciones (UNIMINUTO)  
+**Gabo** — Técnico en Programación de Software · Redes de Telecomunicaciones 
 Intereses: ciberseguridad, automatización, herramientas CLI.
 
 ---
